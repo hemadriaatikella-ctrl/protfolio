@@ -1,0 +1,1819 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hemadri Aatikella | Data Scientist & Developer</title>
+
+    <meta name="description"
+          content="Portfolio of Hemadri Aatikella - Data Science, Python, Django, Machine Learning and Web Development.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(11, 17, 32, 0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #1f2937;
+        }
+
+        .nav-container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 18px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #60a5fa;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #d1d5db;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #60a5fa;
+        }
+
+        .menu-btn {
+            display: none;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 100px 20px 60px;
+            background:
+                radial-gradient(circle at top right, #172554, transparent 35%),
+                radial-gradient(circle at bottom left, #111827, transparent 40%);
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero-small {
+            color: #60a5fa;
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 75px);
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .hero h1 span {
+            color: #60a5fa;
+        }
+
+        .hero h2 {
+            font-size: clamp(20px, 3vw, 30px);
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            color: #94a3b8;
+            font-size: 18px;
+        }
+
+        .buttons {
+            margin-top: 35px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 13px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: #2563eb;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 1px solid #475569;
+            color: #e2e8f0;
+        }
+
+        .btn-outline:hover {
+            border-color: #60a5fa;
+            color: #60a5fa;
+            transform: translateY(-3px);
+        }
+
+        /* GENERAL */
+
+        section {
+            max-width: 1150px;
+            margin: auto;
+            padding: 90px 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 38px;
+            color: white;
+        }
+
+        .section-title p {
+            color: #64748b;
+            margin-top: 8px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            color: #94a3b8;
+            margin-bottom: 15px;
+        }
+
+        .about-card {
+            background: #111827;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #1f2937;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            padding: 13px 0;
+            border-bottom: 1px solid #1f2937;
+        }
+
+        .info:last-child {
+            border-bottom: none;
+        }
+
+        .info span:first-child {
+            color: #64748b;
+        }
+
+        .info span:last-child {
+            color: #e5e7eb;
+        }
+
+        /* SKILLS */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 14px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            border-color: #2563eb;
+        }
+
+        .skill-card h3 {
+            color: #60a5fa;
+            margin-bottom: 12px;
+        }
+
+        .skill-card p {
+            color: #94a3b8;
+        }
+
+        /* PROJECTS */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 16px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            border-color: #2563eb;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+        }
+
+        .project-number {
+            color: #3b82f6;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .project-card h3 {
+            margin: 10px 0;
+            font-size: 24px;
+        }
+
+        .project-card p {
+            color: #94a3b8;
+            margin-bottom: 20px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            background: #1e293b;
+            color: #93c5fd;
+            padding: 6px 10px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        /* EDUCATION */
+
+        .timeline {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .timeline-item {
+            background: #111827;
+            border-left: 3px solid #2563eb;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .timeline-item h3 {
+            color: white;
+        }
+
+        .timeline-item p {
+            color: #94a3b8;
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            max-width: 750px;
+            margin: auto;
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 18px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .contact-box h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .contact-box p {
+            color: #94a3b8;
+            margin-bottom: 25px;
+        }
+
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .contact-details a {
+            color: #60a5fa;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            border-top: 1px solid #1f2937;
+            padding: 30px;
+            color: #64748b;
+        }
+
+        /* ANIMATION */
+
+        .fade-in {
+            animation: fadeIn 1.2s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 800px) {
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 65px;
+                left: 0;
+                width: 100%;
+                background: #0b1120;
+                flex-direction: column;
+                padding: 25px;
+                text-align: center;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 500px) {
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            section {
+                padding: 70px 18px;
+            }
+
+            .contact-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <div class="nav-container">
+
+        <div class="logo"> 
+            HA.
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </div>
+
+    </div>
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content fade-in">
+
+        <div class="hero-small">
+            Hello, I'm
+        </div>
+
+        <h1>
+            Hemadri <span>Aatikella</span>
+        </h1>
+
+        <h2>
+            Data Science | Python | Django | Machine Learning
+        </h2>
+
+        <p>
+            B.Tech Data Science graduate passionate about building
+            intelligent applications, data-driven solutions and
+            modern web applications.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#projects" class="btn btn-primary">
+                View My Projects
+            </a>
+
+            <a href="https://github.com/hemadriaatikella-ctrl"
+               target="_blank"
+               class="btn btn-outline">
+                GitHub
+            </a>
+
+            <a href="mailto:hemadriaatikella@gmail.com"
+               class="btn btn-outline">
+                Contact Me
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="section-title">
+
+        <h2>About Me</h2>
+
+        <p>Get to know me</p>
+
+    </div>
+
+
+    <div class="about">
+
+        <div class="about-text">
+
+            <h3>
+                Data Science Graduate & Developer
+            </h3>
+
+            <p>
+                I am a B.Tech graduate in Data Science with
+                hands-on experience in Python, Machine Learning,
+                NLP, Django, SQL, JavaScript, HTML and CSS.
+            </p>
+
+            <p>
+                I enjoy building practical applications that
+                combine data, artificial intelligence and web
+                technologies.
+            </p>
+
+            <p>
+                My projects include AI healthcare systems,
+                computer vision, agentic AI dashboards and
+                Django-based web applications.
+            </p>
+
+        </div>
+
+
+        <div class="about-card">
+
+            <div class="info">
+                <span>Name</span>
+                <span>Hemadri Aatikella</span>
+            </div>
+
+            <div class="info">
+                <span>Degree</span>
+                <span>B.Tech Data Science</span>
+            </div>
+
+            <div class="info">
+                <span>Location</span>
+                <span>Hyderabad, Telangana</span>
+            </div>
+
+            <div class="info">
+                <span>Email</span>
+                <span>hemadriaatikella@gmail.com</span>
+            </div>
+
+            <div class="info">
+                <span>Phone</span>
+                <span>+91 6304665348</span>
+            </div>
+
+            <div class="info">
+                <span>GitHub</span>
+
+                <span>
+                    <a href="https://github.com/hemadriaatikella-ctrl"
+                       target="_blank">
+                        View Profile
+                    </a>
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="section-title">
+
+        <h2>My Skills</h2>
+
+        <p>Technologies and tools I work with</p>
+
+    </div>
+
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <p>
+                Python<br>
+                C
+            </p>
+        </div>
+
+
+        <div class="skill-card">
+            <h3>Data & AI</h3>
+            <p>
+                Machine Learning<br>
+                NLP<br>
+                Power BI<br>
+                Advanced Excel
+            </p>
+        </div>
+
+
+        <div class="skill-card">
+            <h3>Backend & Web</h3>
+            <p>
+                Django<br>
+                HTML<br>
+                CSS<br>
+                JavaScript
+            </p>
+        </div>
+
+
+        <div class="skill-card">
+            <h3>Databases</h3>
+            <p>
+                MySQL<br>
+                MongoDB
+            </p>
+        </div>
+
+
+        <div class="skill-card">
+            <h3>Developer Tools</h3>
+            <p>
+                GitHub<br>
+                VS Code<br>
+                Postman<br>
+                Google Colab
+            </p>
+        </div>
+
+
+        <div class="skill-card">
+            <h3>Core Skills</h3>
+            <p>
+                Data Structures<br>
+                Algorithms<br>
+                Problem Solving
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <div class="section-title">
+
+        <h2>Featured Projects</h2>
+
+        <p>Some of the projects I have worked on</p>
+
+    </div>
+
+
+    <div class="projects-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-card">
+
+            <div class="project-number">
+                PROJECT 01
+            </div>
+
+            <h3>
+                Employee Management System
+            </h3>
+
+            <p>
+                Developed a web-based employee management
+                application using Django for backend development
+                and MySQL for database management.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Django</span>
+                <span class="tag">Python</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="project-card">
+
+            <div class="project-number">
+                PROJECT 02
+            </div>
+
+            <h3>
+                Agentic AI Calling Automation
+            </h3>
+
+            <p>
+                Developed a dashboard to track campaign
+                performance and improve reporting efficiency.
+            </p>
+
+            <div class="tags">
+                <span class="tag">AI</span>
+                <span class="tag">Dashboard</span>
+                <span class="tag">Automation</span>
+                <span class="tag">Analytics</span>
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+
+            <div class="project-number">
+                PROJECT 03
+            </div>
+
+            <h3>
+                AI Healthcare Chatbot
+            </h3>
+
+            <p>
+                Developed an intent-based healthcare chatbot
+                using Python, Machine Learning and NLP to
+                provide relevant responses.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">NLP</span>
+                <span class="tag">AI</span>
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 4 -->
+
+        <div class="project-card">
+
+            <div class="project-number">
+                PROJECT 04
+            </div>
+
+            <h3>
+                Face Mask Detection
+            </h3>
+
+            <p>
+                Developed a real-time face mask detection
+                system using Python, OpenCV and image
+                processing techniques.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">Machine Learning</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <div class="section-title">
+
+        <h2>Education</h2>
+
+        <p>My academic background</p>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <h3>
+                Bachelor of Technology — Data Science
+            </h3>
+
+            <p>
+                Samskruti College of Engineering and Technology
+            </p>
+
+            <p>
+                GPA: 6.5 / 10
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <h3>
+                Class XII
+            </h3>
+
+            <p>
+                Vignan Vidhyalayam Junior College
+            </p>
+
+            <p>
+                GPA: 70%
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <h3>
+                Class X
+            </h3>
+
+            <p>
+                Vignan School
+            </p>
+
+            <p>
+                GPA: 87%
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <h3>
+                Internship Completion Certificate
+            </h3>
+
+            <p>
+                NxtChapter
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="section-title">
+
+        <h2>Let's Connect</h2>
+
+        <p>I'm open to opportunities and collaborations</p>
+
+    </div>
+
+
+    <div class="contact-box">
+
+        <h2>
+            Have a project or opportunity?
+        </h2>
+
+        <p>
+            Feel free to contact me regarding job opportunities,
+            internships, projects or collaborations.
+        </p>
+
+
+        <div class="contact-details">
+
+            <a href="mailto:hemadriaatikella@gmail.com">
+                📧 Email
+            </a>
+
+            <a href="tel:+916304665348">
+                📱 Phone
+            </a>
+
+            <a href="https://github.com/hemadriaatikella-ctrl"
+               target="_blank">
+                💻 GitHub
+            </a>
+
+        </div>
+
+
+        <a href="mailto:hemadriaatikella@gmail.com"
+           class="btn btn-primary">
+
+            Send Me an Email
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Hemadri Aatikella. All Rights Reserved.
+    </p>
+
+    <p>
+        Data Science • Python • Django • Machine Learning
+    </p>
+
+</footer>
+
+
+<script>
+
+    function toggleMenu() {
+
+        const navLinks = document.getElementById("navLinks");
+
+        navLinks.classList.toggle("active");
+
+    }
+
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            document.getElementById("navLinks")
+                .classList.remove("active");
+
+        });
+
+    });
+
+</script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemadri Aatikella | Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg: #090e0d;
+    --card: #111a17;
+    --card2: #16221e;
+    --mint: #a7f3d0;
+    --green: #34d399;
+    --white: #f4f7f5;
+    --muted: #9aa9a2;
+    --border: rgba(167,243,208,0.13);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(9,14,13,.92);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    min-height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Space Grotesk';
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--mint);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.nav-links a:hover {
+    color: var(--mint);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    padding: 85px 0 65px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.5fr .8fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--mint);
+    border: 1px solid var(--border);
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk';
+    font-size: clamp(38px, 6vw, 66px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--mint);
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .3s;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: var(--mint);
+    color: #07110d;
+}
+
+.btn-primary:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+    border-color: var(--mint);
+    color: var(--mint);
+}
+
+.profile-card {
+    background: linear-gradient(145deg, #192720, #101714);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 18px;
+    text-align: center;
+}
+
+.profile-img {
+    width: 100%;
+    aspect-ratio: 1 / 1.05;
+    object-fit: cover;
+    border-radius: 15px;
+    background: var(--card2);
+}
+
+.profile-card h3 {
+    margin-top: 15px;
+    font-family: 'Space Grotesk';
+}
+
+.profile-card p {
+    font-size: 13px;
+    margin: 3px auto 0;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 55px 0;
+}
+
+.section-title {
+    margin-bottom: 27px;
+}
+
+.section-title small {
+    color: var(--green);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.section-title h2 {
+    font-family: 'Space Grotesk';
+    font-size: 32px;
+    margin-top: 5px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.info-item {
+    background: var(--card2);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.info-item small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.info-item h4 {
+    color: var(--mint);
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.skill-card h3 {
+    color: var(--mint);
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags span {
+    background: var(--card2);
+    border: 1px solid var(--border);
+    padding: 7px 11px;
+    border-radius: 7px;
+    color: #d5e2da;
+    font-size: 12px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 24px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--green);
+}
+
+.project-number {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.project-card h3 {
+    font-family: 'Space Grotesk';
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.tech {
+    color: var(--mint);
+    font-size: 11px;
+    line-height: 2;
+}
+
+/* EDUCATION */
+
+.education-card {
+    border-left: 3px solid var(--green);
+}
+
+.education-card h3 {
+    margin-bottom: 5px;
+}
+
+.education-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact-box {
+    text-align: center;
+    background: linear-gradient(145deg, #172820, #101714);
+    border: 1px solid var(--border);
+    padding: 40px 20px;
+    border-radius: 18px;
+}
+
+.contact-box h2 {
+    font-family: 'Space Grotesk';
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+footer {
+    padding: 25px 0;
+    text-align: center;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+    .hero-grid, .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card {
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #101714;
+        padding: 22px;
+        flex-direction: column;
+        gap: 18px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        padding-top: 55px;
+    }
+
+    .skills-grid, .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 27px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <a href="#home" class="logo">HEMADRI<span>.</span></a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container hero-grid">
+
+    <div>
+        <span class="tag">● AVAILABLE FOR OPPORTUNITIES</span>
+
+        <h1>
+            Hello, I'm<br>
+            <span>Hemadri Aatikella.</span>
+        </h1>
+
+        <h3>Python Developer | Data Science | AI & Machine Learning</h3>
+
+        <p>
+            I am a Data Science graduate passionate about Python,
+            Artificial Intelligence, Machine Learning and building
+            practical software applications. I enjoy learning new
+            technologies and solving real-world problems through code.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn btn-primary">Explore Projects ↗</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="profile-card">
+        <!-- Replace profile.jpg with your actual photo filename -->
+        <img src="profile.jpg" alt="Hemadri Aatikella profile photo"
+             class="profile-img"
+             onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='grid';">
+
+        <div id="photoFallback" style="display:none;aspect-ratio:1/1.05;background:#16221e;border-radius:15px;place-items:center;color:#a7f3d0;font-size:60px;font-weight:bold;">
+            HA
+        </div>
+
+        <h3>Hemadri Aatikella</h3>
+        <p>Data Science Graduate</p>
+    </div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+
+    <div class="section-title">
+        <small>Introduction</small>
+        <h2>About Me</h2>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="card">
+            <p>
+                I completed my Bachelor of Technology in Data Science
+                from Samskruti College of Engineering and Technology.
+                My interests include Python development, machine learning,
+                artificial intelligence, backend development and data analysis.
+                <br><br>
+                I have worked on practical projects involving AI calling
+                automation, healthcare chatbots, computer vision and
+                predictive modelling. I am continuously improving my
+                programming and development skills through hands-on practice.
+            </p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-item">
+                <small>Degree</small>
+                <h4>B.Tech Data Science</h4>
+            </div>
+            <div class="info-item">
+                <small>Location</small>
+                <h4>Hyderabad, India</h4>
+            </div>
+            <div class="info-item">
+                <small>Focus</small>
+                <h4>AI & Python</h4>
+            </div>
+            <div class="info-item">
+                <small>Experience</small>
+                <h4>Fresher</h4>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+
+    <div class="section-title">
+        <small>My Expertise</small>
+        <h2>Technical Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="card skill-card">
+            <h3>Programming</h3>
+            <div class="skill-tags">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>JavaScript Basics</span>
+            </div>
+        </div>
+
+        <div class="card skill-card">
+            <h3>AI & Machine Learning</h3>
+            <div class="skill-tags">
+                <span>Machine Learning</span>
+                <span>NLP</span>
+                <span>Scikit-learn</span>
+                <span>PyTorch Basics</span>
+            </div>
+        </div>
+
+        <div class="card skill-card">
+            <h3>Python Libraries</h3>
+            <div class="skill-tags">
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Matplotlib</span>
+                <span>OpenCV</span>
+            </div>
+        </div>
+
+        <div class="card skill-card">
+            <h3>Backend Development</h3>
+            <div class="skill-tags">
+                <span>Django</span>
+                <span>Flask Fundamentals</span>
+                <span>FastAPI Fundamentals</span>
+                <span>REST API Concepts</span>
+            </div>
+        </div>
+
+        <div class="card skill-card">
+            <h3>Generative AI</h3>
+            <div class="skill-tags">
+                <span>LangChain</span>
+                <span>RAG Fundamentals</span>
+                <span>Prompt Engineering</span>
+            </div>
+        </div>
+
+        <div class="card skill-card">
+            <h3>Tools & Database</h3>
+            <div class="skill-tags">
+                <span>MySQL</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Docker Basics</span>
+                <span>VS Code</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+
+    <div class="section-title">
+        <small>My Work</small>
+        <h2>Featured Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+            <span class="project-number">PROJECT 01</span>
+            <h3>AI Calling Automation</h3>
+            <p>
+                Worked on a Python and Django application exploring
+                AI-powered calling through Vapi AI. Practised API
+                integration, backend functionality and MySQL data handling.
+            </p>
+            <div class="tech">Python · Django · Vapi AI · MySQL · APIs</div>
+        </article>
+
+        <article class="project-card">
+            <span class="project-number">PROJECT 02</span>
+            <h3>AI Healthcare Chatbot</h3>
+            <p>
+                An intent-based chatbot project that processes user
+                queries and provides relevant responses using Natural
+                Language Processing and machine learning concepts.
+            </p>
+            <div class="tech">Python · NLP · Machine Learning · Scikit-learn</div>
+        </article>
+
+        <article class="project-card">
+            <span class="project-number">PROJECT 03</span>
+            <h3>Face Mask Detection</h3>
+            <p>
+                A computer vision project designed to identify mask
+                and no-mask conditions from image input using image
+                processing techniques.
+            </p>
+            <div class="tech">Python · OpenCV · Computer Vision</div>
+        </article>
+
+        <article class="project-card">
+            <span class="project-number">PROJECT 04</span>
+            <h3>Student Performance Analysis</h3>
+            <p>
+                Analysed student datasets to explore relationships
+                between study hours, attendance and academic marks.
+                Practised data cleaning and visualization.
+            </p>
+            <div class="tech">Python · Pandas · NumPy · Matplotlib</div>
+        </article>
+
+        <article class="project-card">
+            <span class="project-number">PROJECT 05</span>
+            <h3>Student Marks Prediction</h3>
+            <p>
+                Practised a regression workflow using study hours
+                and attendance to predict student marks and evaluate
+                model predictions.
+            </p>
+            <div class="tech">Python · Pandas · Scikit-learn · Linear Regression</div>
+        </article>
+
+        <article class="project-card">
+            <span class="project-number">PROJECT 06</span>
+            <h3>House Price Prediction</h3>
+            <p>
+                Used an area-and-price dataset to practise regression
+                modelling and generate house price predictions for
+                sample inputs.
+            </p>
+            <div class="tech">Python · Pandas · Scikit-learn</div>
+        </article>
+
+    </div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+
+    <div class="section-title">
+        <small>Academic Background</small>
+        <h2>Education</h2>
+    </div>
+
+    <div class="card education-card">
+        <h3>Bachelor of Technology – Data Science</h3>
+        <p>Samskruti College of Engineering and Technology</p>
+        <p>2022 – 2026</p>
+    </div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+
+    <div class="contact-box">
+        <small style="color:#a7f3d0;letter-spacing:2px;">GET IN TOUCH</small>
+        <h2>Let's Connect</h2>
+        <p>
+            I am interested in fresher opportunities in Python,
+            Data Science, AI/ML and Backend Development.
+            Feel free to contact me.
+        </p>
+
+        <div class="contact-links">
+            <a class="btn btn-primary"
+               href="mailto:hemadriaatikella@gmail.com">
+               Send Email ↗
+            </a>
+
+            <a class="btn btn-outline"
+               href="https://github.com/hemadriaatikella-ctrl"
+               target="_blank" rel="noopener">
+               GitHub ↗
+            </a>
+
+            <a class="btn btn-outline"
+               href="https://www.linkedin.com/"
+               target="_blank" rel="noopener">
+               LinkedIn ↗
+            </a>
+
+            <a class="btn btn-outline"
+               href="tel:+916304665348">
+               Call Me
+            </a>
+        </div>
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container">
+        © <span id="year"></span> Hemadri Aatikella. Built with HTML, CSS & JavaScript.
+    </div>
+</footer>
+
+<script>
+// Mobile navigation
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+    menuBtn.textContent =
+        navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+// Close mobile menu after selecting a link
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuBtn.textContent = "☰";
+    });
+});
+
+// Dynamic copyright year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
+
+
+
